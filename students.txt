@@ -1,0 +1,72 @@
+Name: Amit
+Email: amit@gmail.com
+Phone: 9876543210
+
+Name: Amit
+Email: amit@gmail.com
+Phone: 9876543210
+
+Name: Amit
+Email: amit@gmail.com
+Phone: 9876543210
+
+Name: Amit
+Email: amit@gmail.com
+Phone: 
+
+Name: Amit
+Email: amit@gmail.com
+Phone: '9876543210'
+
+Name: Amit
+Email: amit@gmail.com
+Phone: 9876543210
+
+Name: Amit
+Email: amit@gmail.com
+Phone: 9876543210
+
+Name: karan
+Email: amit@gmail.com
+Phone: 9876543210
+
+Name: karan
+Email: karan@gmail.com
+Phone: 9876543210
+
+Name: karan
+Email: karan@gmail.com
+Phone: 9876543210
+
+Name: karan
+Email: karan@gmail.com
+Phone: 4544544664
+
+Name: karan
+Email: karan@gmail.com
+Phone: 4544544664
+
+Name: karan
+Email: karan@gmail.com
+Phone: 4544544664
+
+Name: karan
+Email: karan@gmail.com
+Phone: 4544544664
+
+Name: {name}
+Email: karan@gmail.com
+Phone: 4544544664
+
+Name: {name}
+Email: {email}
+Phone: 4544544664
+
+Name: {name}
+Email: {email}
+Phone: {phone}
+
+Name: karan
+Email: karan@gmail.com
+Phone: 4544544664
+
